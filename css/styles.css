@@ -1,0 +1,36 @@
+/* Variáveis CSS - nome  VÁLIDO - deve começar com -- - deve ser no :root  */
+:root {
+    --color-green:hsl(75, 94%, 57%);
+    --color-white:hsl(0, 0%, 100%);
+    --clor-grey-700: hsl(0, 0%, 20%);
+    --clor-grey-800: hsl(0, 0%, 12%);
+    --clor-grey-900: hsl(0, 0%, 8%);
+}
+
+body {
+    background-color: var(--clor-grey-900);
+}
+
+.container {
+    background-color: var(--clor-grey-800);
+    color: var(--color-white);
+    width: 500px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.container img {
+    border-radius: 50%;
+    border: 3px solid var(--color-white);
+    transition: .5s;
+}
+
+
+.container:hover img {
+    border-color: var(--color-green);
+    scale: 1.1;
+}
+
+.container h2 {
+    color: var(--color-green);
+}
